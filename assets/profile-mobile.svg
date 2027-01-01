@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="274" viewBox="0 0 720 274" role="img" aria-labelledby="title description">
+  <title id="title">Ivan Homziak — Senior Backend Engineer</title>
+  <desc id="description">Distributed systems and AI infrastructure. Three connected layers with an IH monogram on the top chip.</desc>
+  <defs>
+    <linearGradient id="sky" x2="95%" y2="100%">
+      <stop stop-color="#0b1628"/><stop offset="1" stop-color="#080f21"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#116888" stop-opacity=".45"/><stop offset="1" stop-color="#0d4061" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="indigo">
+      <stop stop-color="#334ce2" stop-opacity=".37"/><stop offset="1" stop-color="#172b9e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gridFade">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".30" stop-color="#fff" stop-opacity=".14"/><stop offset=".415" stop-color="#fff"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0 56 28M0 28 56 0" fill="none" stroke="#76cafd" stroke-opacity=".13" stroke-width=".8"/>
+      <circle cx="28" cy="14" r="1" fill="#83dfff" opacity=".34"/>
+    </pattern>
+    <mask id="fade" x="-480" y="-200" width="850" height="550" maskUnits="userSpaceOnUse">
+      <rect x="-480" y="-200" width="850" height="550" fill="url(#gridFade)"/>
+    </mask>
+    <linearGradient id="top" x1="20%" x2="70%" y2="100%">
+      <stop stop-color="#186579"/><stop offset=".42" stop-color="#104c65"/><stop offset="1" stop-color="#127588"/>
+    </linearGradient>
+    <linearGradient id="middle" x1="50%" x2="50%" y2="100%">
+      <stop stop-color="#0b3149"/><stop offset=".6" stop-color="#12305d"/><stop offset="1" stop-color="#115192"/>
+    </linearGradient>
+    <linearGradient id="base" x1="50%" x2="50%" y2="100%">
+      <stop stop-color="#19285e"/><stop offset=".7" stop-color="#151e51"/><stop offset="1" stop-color="#243b92"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#0d152f"/><stop offset=".47" stop-color="#162e52"/><stop offset=".5" stop-color="#254064"/><stop offset=".54" stop-color="#0b172e"/><stop offset="1" stop-color="#070f27"/>
+    </linearGradient>
+    <linearGradient id="core" x1="5%" x2="80%" y2="100%">
+      <stop stop-color="#ddfffb"/><stop offset=".5" stop-color="#6dfbe9"/><stop offset="1" stop-color="#25c8d6"/>
+    </linearGradient>
+    <path id="plane" d="M-137-6-12-68Q0-74 12-68L137-6Q149 0 137 6L12 68Q0 74-12 68L-137 6Q-149 0-137-6Z"/>
+    <path id="rim" d="M-143 0v13q0 3 6 6L-12 81q12 6 24 0l125-62q6-3 6-6V0Z"/>
+    <g id="ports" transform="translate(-116 22) skewY(26.5)" fill="currentColor">
+      <rect width="17" height="3" rx="1"/><rect x="22" width="8" height="3" rx="1"/>
+      <rect x="35" width="4" height="3" rx="1"/><rect x="44" width="4" height="3" rx="1"/>
+    </g>
+    <g id="vents" stroke="currentColor" stroke-width="2" opacity=".8" transform="translate(82 34) skewY(-26.5)">
+      <path d="M0 0v5m5-5v5m5-5v5m5-5v5m5-5v5m5-5v5m5-5v5m5-5v5"/>
+    </g>
+    <g id="unit" stroke="currentColor" stroke-width="1.6">
+      <use xlink:href="#rim" fill="url(#metal)" stroke-opacity=".85"/>
+      <use xlink:href="#plane"/>
+      <use xlink:href="#plane" transform="scale(.89)" fill="none" opacity=".45"/>
+      <g stroke="none"><use xlink:href="#ports"/></g>
+      <use xlink:href="#vents"/>
+    </g>
+    <g id="terminal">
+      <circle r="8" fill="currentColor" opacity=".17"/><circle r="3" fill="currentColor"/>
+    </g>
+    <g id="pcb" stroke="#a4fff7" stroke-width="1.4" fill="none">
+      <path d="M-34-34-58-58H-76M-44-24-69-49H-94M-54-14-79-39H-112M-64-4-89-29H-124"/>
+      <path d="M-80-21h-9l-7 7h-13M-65 0h-54"/>
+    </g>
+    <g id="stack">
+      <ellipse cx="0" cy="-12" rx="385" ry="240" fill="url(#haze)"/>
+      <ellipse cx="24" cy="154" rx="306" ry="179" fill="url(#indigo)"/>
+      <g mask="url(#fade)">
+        <rect x="-480" y="-200" width="850" height="550" fill="url(#grid)"/>
+        <g fill="none" stroke-linejoin="round" stroke-width="1.7">
+          <path stroke="#4564ed" d="M0 112-84 154h-112l-112 56M0 140l84 42h56l112 56"/>
+          <path stroke="#2f86ca" d="M-392 168-252 98h56L84-42h56l168-84M-308-84l168 84v28L28 112h168l112 56"/>
+          <path stroke="#2588ac" d="M-280-14h84l140 70H84l112-56h56l84-42M-168-126-84-84v28L140 56h56l112 56"/>
+          <path stroke="#5bf9e1" d="M-196 98-112 56M140-42l56-28M140 56h56l56 28"/>
+          <path stroke="#7898ff" d="M-140 154h-56l-28 14M140 112h56l56 28"/>
+        </g>
+        <g color="#5ef5db">
+          <use xlink:href="#terminal" x="-196" y="98"/><use xlink:href="#terminal" x="140" y="-42"/>
+          <use xlink:href="#terminal" x="196" y="56"/><use xlink:href="#terminal" x="-196" y="-14"/>
+        </g>
+        <g color="#91adff">
+          <use xlink:href="#terminal" x="-196" y="154"/><use xlink:href="#terminal" x="-140" y="0"/>
+          <use xlink:href="#terminal" x="196" y="112"/><use xlink:href="#terminal" x="196" y="182"/>
+        </g>
+      </g>
+      <g transform="translate(0 108)">
+        <use xlink:href="#unit" fill="url(#base)" color="#7791ff"/>
+        <use xlink:href="#plane" transform="translate(0 -8) scale(.83)" fill="#080d29" opacity=".74"/>
+      </g>
+      <path d="M-121 4v116M121 4v116M0 67v102M-61 36v106M61 36v106" stroke="#8ac4fa" stroke-dasharray="3 5" stroke-width="1.5" opacity=".9"/>
+      <g transform="translate(0 54)">
+        <use xlink:href="#unit" fill="url(#middle)" color="#45bbff"/>
+        <use xlink:href="#plane" transform="translate(0 -8) scale(.83)" fill="#071329" opacity=".72"/>
+      </g>
+      <path d="M-121 4v62M121 4v62M0 67v50M-61 36v55M61 36v55" stroke="#71e7ff" stroke-dasharray="3 5" stroke-width="1.5"/>
+      <use xlink:href="#unit" fill="url(#top)" color="#5cefe2"/>
+      <g opacity=".6" transform="scale(1 .5)">
+        <use xlink:href="#pcb"/><use xlink:href="#pcb" transform="scale(-1 1)"/>
+        <use xlink:href="#pcb" transform="scale(1 -1)"/><use xlink:href="#pcb" transform="scale(-1 -1)"/>
+      </g>
+      <use xlink:href="#plane" transform="scale(.62)" fill="#09233c" stroke="#53f6df" stroke-width="2"/>
+      <use xlink:href="#rim" transform="translate(0 -9) scale(.52 .66)" fill="#11848a" stroke="#73fff3" stroke-width="2"/>
+      <use xlink:href="#plane" transform="translate(0 -9) scale(.52)" fill="url(#core)" stroke="#c3fffb" stroke-width="3"/>
+      <g transform="matrix(1 .5 -1 .5 0 -9)" fill="#092639">
+        <path d="M-20-17h8v34h-8zM-6-17h8v13h10v-13h8v34h-8V4H2v13h-8Z"/>
+      </g>
+    </g>
+  </defs>
+  <clipPath id="frame"><rect width="720" height="274" rx="16"/></clipPath>
+  <g clip-path="url(#frame)">
+    <rect width="720" height="274" fill="url(#sky)"/>
+    <use xlink:href="#stack" transform="translate(598 77) scale(.68)"/>
+    <g transform="translate(35 64)">
+      <path fill="#5cf1da" d="M0 0 10-19h8L8 0zm13 0 10-19h8L21 0Z"/>
+      <text x="46" y="0" fill="#68f4de" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="24" font-weight="600" letter-spacing="1.5">SENIOR BACKEND ENGINEER</text>
+    </g>
+    <g transform="translate(30 153) scale(.728)" fill="#f3f9ff" aria-label="Ivan Homziak">
+      <path transform="translate(0 0)" d="M6.8 0L6.8 -72.1L20.4 -72.1L20.4 0L6.8 0Z"/>
+      <path transform="translate(23 0)" d="M17.9 0L1.7 -51.1L15.4 -51.1L27.3 -9.5L29.1 -9.5L41 -51.1L54.8 -51.1L38.5 0L17.9 0Z"/>
+      <path transform="translate(75.2 0)" d="M23.1 1.4Q17.6 1.4 13.3 -0.5Q9 -2.4 6.4 -6Q3.9 -9.7 3.9 -14.9Q3.9 -20.2 6.4 -23.7Q9 -27.3 13.4 -29.1Q17.9 -30.9 23.7 -30.9L37.7 -30.9L37.7 -33.8Q37.7 -37.4 35.4 -39.7Q33.2 -42 28.2 -42Q23.4 -42 21 -39.8Q18.6 -37.6 17.9 -34.1L6 -38.1Q7.2 -42 9.9 -45.3Q12.7 -48.5 17.3 -50.5Q21.8 -52.5 28.4 -52.5Q38.5 -52.5 44.4 -47.5Q50.3 -42.4 50.3 -32.9L50.3 -13.8Q50.3 -10.7 53.2 -10.7L57.3 -10.7L57.3 0L48.6 0Q44.8 0 42.3 -1.8Q39.9 -3.7 39.9 -6.8L39.9 -6.9L37.9 -6.9Q37.5 -5.7 36 -3.6Q34.6 -1.7 31.5 -0.1Q28.4 1.4 23.1 1.4ZM25.3 -9.1Q30.8 -9.1 34.2 -12.1Q37.7 -15.1 37.7 -20.2L37.7 -21.2L24.6 -21.2Q21 -21.2 19 -19.7Q16.9 -18.1 16.9 -15.3Q16.9 -12.6 19.1 -10.8Q21.2 -9.1 25.3 -9.1Z"/>
+      <path transform="translate(130.6 0)" d="M7.2 0L7.2 -51.1L20 -51.1L20 -44.4L21.8 -44.4Q23.1 -47.1 26.5 -49.5Q29.9 -51.9 36.8 -51.9Q42.7 -51.9 47.2 -49.2Q51.7 -46.4 54.2 -41.6Q56.7 -36.9 56.7 -30.5L56.7 0L43.7 0L43.7 -29.4Q43.7 -35.2 40.8 -38.1Q38 -41 32.8 -41Q26.8 -41 23.5 -37Q20.2 -33.1 20.2 -26L20.2 0L7.2 0Z"/>
+      <path transform="translate(211.8 0)" d="M6.8 0L6.8 -72.1L20.4 -72.1L20.4 -42.3L47.2 -42.3L47.2 -72.1L60.8 -72.1L60.8 0L47.2 0L47.2 -30L20.4 -30L20.4 0L6.8 0Z"/>
+      <path transform="translate(275.1 0)" d="M31.5 1.4Q23.9 1.4 17.8 -1.6Q11.7 -4.7 8.2 -10.6Q4.7 -16.5 4.7 -24.7L4.7 -26.4Q4.7 -34.6 8.2 -40.5Q11.7 -46.3 17.8 -49.4Q23.9 -52.5 31.5 -52.5Q39.1 -52.5 45.2 -49.4Q51.3 -46.3 54.8 -40.5Q58.3 -34.6 58.3 -26.4L58.3 -24.7Q58.3 -16.5 54.8 -10.6Q51.3 -4.7 45.2 -1.6Q39.1 1.4 31.5 1.4ZM31.5 -10.1Q37.5 -10.1 41.4 -14Q45.3 -17.8 45.3 -25L45.3 -26.1Q45.3 -33.3 41.4 -37.1Q37.6 -41 31.5 -41Q25.5 -41 21.6 -37.1Q17.7 -33.3 17.7 -26.1L17.7 -25Q17.7 -17.8 21.6 -14Q25.5 -10.1 31.5 -10.1Z"/>
+      <path transform="translate(334 0)" d="M7.2 0L7.2 -51.1L20 -51.1L20 -45.5L21.8 -45.5Q23.2 -48.1 26.3 -50Q29.3 -51.9 34.4 -51.9Q39.9 -51.9 43.2 -49.8Q46.4 -47.7 48.2 -44.3L50.1 -44.3Q51.8 -47.6 55 -49.7Q58.2 -51.9 64.1 -51.9Q68.8 -51.9 72.6 -49.9Q76.5 -47.9 78.8 -43.8Q81.2 -39.8 81.2 -33.6L81.2 0L68.2 0L68.2 -32.6Q68.2 -36.9 66 -39Q63.9 -41.1 59.9 -41.1Q55.5 -41.1 53.1 -38.2Q50.7 -35.4 50.7 -30.2L50.7 0L37.7 0L37.7 -32.6Q37.7 -36.9 35.5 -39Q33.4 -41.1 29.4 -41.1Q25 -41.1 22.6 -38.2Q20.2 -35.4 20.2 -30.2L20.2 0L7.2 0Z"/>
+      <path transform="translate(417.7 0)" d="M5.4 0L5.4 -15.4L33.4 -38.7L33.4 -40.4L6.4 -40.4L6.4 -51.1L47.6 -51.1L47.6 -35.6L19.6 -12.4L19.6 -10.7L48.4 -10.7L48.4 0L5.4 0Z"/>
+      <path transform="translate(466.9 0)" d="M7.2 0L7.2 -51.1L20.2 -51.1L20.2 0L7.2 0ZM13.7 -57.1Q10.2 -57.1 7.8 -59.3Q5.4 -61.6 5.4 -65.3Q5.4 -69 7.8 -71.3Q10.2 -73.6 13.7 -73.6Q17.3 -73.6 19.7 -71.3Q22 -69 22 -65.3Q22 -61.6 19.7 -59.3Q17.3 -57.1 13.7 -57.1Z"/>
+      <path transform="translate(490.1 0)" d="M23.1 1.4Q17.6 1.4 13.3 -0.5Q9 -2.4 6.4 -6Q3.9 -9.7 3.9 -14.9Q3.9 -20.2 6.4 -23.7Q9 -27.3 13.4 -29.1Q17.9 -30.9 23.7 -30.9L37.7 -30.9L37.7 -33.8Q37.7 -37.4 35.4 -39.7Q33.2 -42 28.2 -42Q23.4 -42 21 -39.8Q18.6 -37.6 17.9 -34.1L6 -38.1Q7.2 -42 9.9 -45.3Q12.7 -48.5 17.3 -50.5Q21.8 -52.5 28.4 -52.5Q38.5 -52.5 44.4 -47.5Q50.3 -42.4 50.3 -32.9L50.3 -13.8Q50.3 -10.7 53.2 -10.7L57.3 -10.7L57.3 0L48.6 0Q44.8 0 42.3 -1.8Q39.9 -3.7 39.9 -6.8L39.9 -6.9L37.9 -6.9Q37.5 -5.7 36 -3.6Q34.6 -1.7 31.5 -0.1Q28.4 1.4 23.1 1.4ZM25.3 -9.1Q30.8 -9.1 34.2 -12.1Q37.7 -15.1 37.7 -20.2L37.7 -21.2L24.6 -21.2Q21 -21.2 19 -19.7Q16.9 -18.1 16.9 -15.3Q16.9 -12.6 19.1 -10.8Q21.2 -9.1 25.3 -9.1Z"/>
+      <path transform="translate(545.4 0)" d="M7.2 0L7.2 -72.1L20.2 -72.1L20.2 -32.2L22.1 -32.2L38.9 -51.1L55.8 -51.1L32.2 -26.4L56.7 0L40 0L22.1 -20.3L20.2 -20.3L20.2 0L7.2 0Z"/>
+    </g>
+    <text x="35" y="228" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" letter-spacing="-.45" fill="#bed0e6">Distributed systems<tspan dx="15" fill="#52e5d6">/</tspan><tspan dx="15">AI infrastructure</tspan></text>
+  </g>
+</svg>
